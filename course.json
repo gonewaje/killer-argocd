@@ -1,0 +1,30 @@
+{
+  "title": "ArgoCD End User Scenarios",
+  "description": "Complete ArgoCD training course",
+  "courses": [
+    {
+      "path": "01-install-argocd"
+    },
+    {
+      "path": "02-access-ui-cli-login"
+    },
+    {
+      "path": "03-create-app-cli"
+    },
+    {
+      "path": "04-create-app-ui"
+    },
+    {
+      "path": "05-drift-detection"
+    },
+    {
+      "path": "06-kustomize"
+    },
+    {
+      "path": "07-helm"
+    },
+    {
+      "path": "08-project-autosync"
+    }
+  ]
+}
