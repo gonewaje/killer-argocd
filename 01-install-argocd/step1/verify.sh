@@ -1,2 +1,2 @@
 #!/bin/bash
-exit 0
+kubectl get ns argocd >/dev/null 2>&1
