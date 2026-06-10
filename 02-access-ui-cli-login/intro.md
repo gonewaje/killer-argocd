@@ -8,7 +8,7 @@ In this lab you will:
 - Access and explore the ArgoCD web UI
 - Install and use the ArgoCD CLI to log in
 
-## ⏳ Background Setup
+## Background Setup
 ArgoCD installation is running automatically. Pods should be ready within 1-2 minutes. If you see connection errors in the steps, wait a moment and retry - the provisioning is likely still completing.
 
 ## ArgoCD UI

@@ -16,14 +16,14 @@
     "imageid": "kubernetes-kubeadm-2nodes",
     "setup": {
       "commands": [
-        "echo '⏳ Provisioning ArgoCD (running in background)...'",
+        "echo 'Provisioning ArgoCD (running in background)...'",
         "kubectl create namespace argocd --dry-run=client -o yaml | kubectl apply -f -",
         "kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml > /tmp/argocd-install.log 2>&1 &",
-        "echo '⏳ Waiting for ArgoCD pods (this may take 1-2 minutes)...'",
+        "echo 'Waiting for ArgoCD pods (this may take 1-2 minutes)...'",
         "sleep 30"
       ],
       "wait": {
-        "text": "echo '✅ ArgoCD is being provisioned. Pods should be ready in ~60 seconds.'"
+        "text": "echo 'ArgoCD is being provisioned. Pods should be ready in ~60 seconds.'"
       }
     }
   }

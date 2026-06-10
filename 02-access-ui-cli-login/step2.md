@@ -5,7 +5,7 @@ Ensure the port-forward is running:
 ```
 kubectl port-forward svc/argocd-server -n argocd 8080:443 > /tmp/argocd-pf.log 2>&1 &
 sleep 2
-echo "✅ Port-forward started"
+echo "Port-forward started"
 ```{{exec}}
 
 Verify the port-forward is active:

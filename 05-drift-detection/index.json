@@ -15,10 +15,10 @@
   "backend": { "imageid": "kubernetes-kubeadm-2nodes",
     "setup": {
       "commands": [
-        "echo '⏳ Provisioning ArgoCD in background...'",
+        "echo 'Provisioning ArgoCD in background...'",
         "kubectl create namespace argocd --dry-run=client -o yaml | kubectl apply -f - > /dev/null 2>&1",
         "kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml > /tmp/argocd-install.log 2>&1 &",
-        "echo '⏳ ArgoCD provisioning started. It will be ready in ~2 minutes.'"
+        "echo 'ArgoCD provisioning started. It will be ready in ~2 minutes.'"
       ]
     } }
 }
