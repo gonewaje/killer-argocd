@@ -1,6 +1,16 @@
 {
-  "title": "Access UI and CLI",
-  "description": "Access UI and CLI",
+  "title": "Lab 2 - Access UI & CLI Login",
+  "description": "Retrieve the initial admin password, access the ArgoCD UI, and log in using the ArgoCD CLI.",
   "difficulty": "Beginner",
-  "time": "15 minutes"
+  "time": "10",
+  "details": {
+    "steps": [
+      { "title": "Retrieve Initial Admin Password", "text": "step1.md" },
+      { "title": "Access the ArgoCD UI", "text": "step2.md" },
+      { "title": "Login Using ArgoCD CLI", "text": "step3.md" }
+    ],
+    "intro": { "text": "intro.md" },
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
 }

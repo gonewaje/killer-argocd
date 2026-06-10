@@ -1,6 +1,31 @@
 {
-  "title": "Install ArgoCD",
-  "description": "Install ArgoCD",
+  "title": "Lab 1 - Install ArgoCD",
+  "description": "Install ArgoCD on a Kubernetes cluster and verify all components are running.",
   "difficulty": "Beginner",
-  "time": "15 minutes"
+  "time": "10",
+  "details": {
+    "steps": [
+      {
+        "title": "Create ArgoCD Namespace",
+        "text": "step1.md"
+      },
+      {
+        "title": "Install ArgoCD",
+        "text": "step2.md"
+      },
+      {
+        "title": "Verify ArgoCD Components",
+        "text": "step3.md"
+      }
+    ],
+    "intro": {
+      "text": "intro.md"
+    },
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
 }
