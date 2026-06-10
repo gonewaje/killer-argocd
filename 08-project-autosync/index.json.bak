@@ -1,0 +1,16 @@
+{
+  "title": "Lab 8 - AppProjects & Auto Sync",
+  "description": "Create AppProjects with RBAC restrictions and enable auto-sync policies.",
+  "difficulty": "Advanced",
+  "time": "20",
+  "details": {
+    "steps": [
+      { "title": "Create an AppProject", "text": "step1.md" },
+      { "title": "Configure RBAC Restrictions", "text": "step2.md" },
+      { "title": "Enable Auto Sync", "text": "step3.md" }
+    ],
+    "intro": { "text": "intro.md" },
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

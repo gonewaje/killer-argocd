@@ -1,0 +1,16 @@
+{
+  "title": "Lab 5 - Drift Detection & Self-Healing",
+  "description": "Understand how ArgoCD detects drift and self-heals applications.",
+  "difficulty": "Intermediate",
+  "time": "15",
+  "details": {
+    "steps": [
+      { "title": "Deploy and Introduce Drift", "text": "step1.md" },
+      { "title": "Observe OutOfSync Detection", "text": "step2.md" },
+      { "title": "Enable Self-Healing", "text": "step3.md" }
+    ],
+    "intro": { "text": "intro.md" },
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}
