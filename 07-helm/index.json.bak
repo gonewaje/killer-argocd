@@ -1,0 +1,16 @@
+{
+  "title": "Lab 7 - Helm Applications",
+  "description": "Deploy a Helm-based application using ArgoCD.",
+  "difficulty": "Intermediate",
+  "time": "15",
+  "details": {
+    "steps": [
+      { "title": "Helm Basics", "text": "step1.md" },
+      { "title": "Deploy Helm App via CLI", "text": "step2.md" },
+      { "title": "Override Helm Values", "text": "step3.md" }
+    ],
+    "intro": { "text": "intro.md" },
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

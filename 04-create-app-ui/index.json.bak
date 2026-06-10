@@ -1,0 +1,16 @@
+{
+  "title": "Lab 4 - Create Application Using UI",
+  "description": "Create an ArgoCD Application through the web UI.",
+  "difficulty": "Beginner",
+  "time": "15",
+  "details": {
+    "steps": [
+      { "title": "Open the ArgoCD UI", "text": "step1.md" },
+      { "title": "Create Application in UI", "text": "step2.md" },
+      { "title": "Sync and Verify via UI", "text": "step3.md" }
+    ],
+    "intro": { "text": "intro.md" },
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

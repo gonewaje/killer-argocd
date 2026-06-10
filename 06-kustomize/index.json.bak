@@ -1,0 +1,16 @@
+{
+  "title": "Lab 6 - Kustomize Applications",
+  "description": "Deploy a Kustomize-based application using ArgoCD.",
+  "difficulty": "Intermediate",
+  "time": "15",
+  "details": {
+    "steps": [
+      { "title": "Understand Kustomize Structure", "text": "step1.md" },
+      { "title": "Deploy Kustomize App via CLI", "text": "step2.md" },
+      { "title": "Verify Kustomize Deployment", "text": "step3.md" }
+    ],
+    "intro": { "text": "intro.md" },
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

@@ -1,6 +1,18 @@
 # Step 1 - Create Application via CLI
 
-First, log in to ArgoCD:
+First, verify ArgoCD is ready and all pods are running:
+
+```
+kubectl wait --for=condition=Ready pods --all -n argocd --timeout=120s 2>/dev/null && echo "ArgoCD is ready"
+```{{exec}}
+
+If the above times out, pods are still initializing. Wait a moment and check status:
+
+```
+kubectl get pods -n argocd
+```{{exec}}
+
+Once pods are ready, log in to ArgoCD:
 
 ```
 ARGOCD_PWD=$(kubectl -n argocd get secret argocd-initial-admin-secret \
